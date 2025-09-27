@@ -17,7 +17,6 @@ app.use(cors({ origin: 'http://localhost:3000' }));
 
 /****** ROUTES ******/ 
 app.use('/', require('./routes/app'));
-// app.use('/auth', require('./routes/auth'));
 
 server.listen(PORT, () => {
   console.log(`Running on port ${PORT}`)
